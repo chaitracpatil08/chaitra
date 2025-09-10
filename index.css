@@ -1,0 +1,14 @@
+.img1{
+    height: 100px;
+    width: 300px;
+    align-items: flex-start;
+}
+
+.img2{
+    height: 40%;
+    width: 90%;
+}
+
+.nav{
+    align-items: end;
+}
